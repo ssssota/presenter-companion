@@ -30,12 +30,5 @@
     "typescript": "^7.0.2",
     "vite": "^8.0.10",
     "void": "^1.14.0"
-  },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "^26.15.0",
-      "onFail": "download"
-    }
   }
 }

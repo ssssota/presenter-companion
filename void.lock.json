@@ -17,7 +17,9 @@
           "RoomsIdWs"
         ]
       }
-    ]
+    ],
+    "account_id": "53939fe1ba74d2de41db7290de39766f",
+    "name": "presenter-companion"
   },
-  "text": "{\n  \"durable_objects\": {\n    \"bindings\": [\n      {\n        \"name\": \"RoomsIdWs\",\n        \"class_name\": \"RoomsIdWs\"\n      }\n    ]\n  },\n  \"migrations\": [\n    {\n      \"tag\": \"void-ws-v1\",\n      \"new_sqlite_classes\": [\n        \"RoomsIdWs\"\n      ]\n    }\n  ]\n}\n"
+  "text": "{\n  \"durable_objects\": {\n    \"bindings\": [\n      {\n        \"name\": \"RoomsIdWs\",\n        \"class_name\": \"RoomsIdWs\"\n      }\n    ]\n  },\n  \"migrations\": [\n    {\n      \"tag\": \"void-ws-v1\",\n      \"new_sqlite_classes\": [\n        \"RoomsIdWs\"\n      ]\n    }\n  ],\n  \"account_id\": \"53939fe1ba74d2de41db7290de39766f\",\n  \"name\": \"presenter-companion\"\n}\n"
 }
