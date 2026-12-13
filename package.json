@@ -1,0 +1,41 @@
+{
+  "name": "presenter-companion",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/notes.test.mjs",
+    "test:e2e": "node tests/presentation.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "fmt": "oxfmt && oxlint --fix",
+    "lint": "oxfmt --check && oxlint"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.12.0",
+    "markdown-it": "^15.0.3",
+    "pdfjs-dist": "^6.5.438",
+    "preact": "^11.3.0",
+    "preact-iso": "^2.12.2",
+    "qrcode": "^1.5.4",
+    "valibot": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
+    "@types/qrcode": "^1.5.6",
+    "jsqr": "^1.4.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.0.10",
+    "void": "^1.14.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.15.0",
+      "onFail": "download"
+    }
+  }
+}
